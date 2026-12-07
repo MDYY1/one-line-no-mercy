@@ -3,9 +3,8 @@
 from pathlib import Path
 
 ROAST = (
-    "Three folders named utils, one named utils2, a file called "
-    "final_final_v3_REAL.js the homepage imports, and a CI job called "
-    "quick-tests that takes 47 minutes."
+    "Our utils folder has a utils2 subfolder, production imports "
+    "final_final_v3_REAL.js, and quick-tests has taken 47 minutes since 2021."
 )
 
 
